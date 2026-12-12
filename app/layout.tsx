@@ -13,20 +13,26 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Saltroad Inn | Coastal Villa & Upstairs Restaurant in Weligama, Sri Lanka",
+  title: "Saltroad Inn Weligama | Coastal Villa, Rooms & Upstairs Restaurant",
   description:
-    "Stay at Saltroad Inn, 159 New Galle Road, Paranakade, Weligama. Spacious Family Room & Double Rooms with kitchen, private bathroom, breakfast included & upstairs restaurant. Book direct: +94 76 740 6735.",
+    "Stay at Saltroad Inn, 159 New Galle Road, Paranakade, Weligama, Southern Province, Sri Lanka. Family Room & Deluxe Double Rooms with kitchen, private bathroom, breakfast included & upstairs dining. Hotline / WhatsApp: 076 740 6735.",
   keywords: [
+    "Saltroad Inn",
     "Saltroad Inn Weligama",
-    "Weligama Villa",
-    "Weligama Guest House",
-    "Restaurant in Weligama",
-    "Family Room Weligama Sri Lanka",
+    "Villa in Weligama",
+    "Best Guest House in Weligama",
+    "Rooms in Weligama Sri Lanka",
+    "Weligama Beach Accommodation",
+    "Upstairs Restaurant Weligama",
+    "Family Room Weligama",
+    "Southern Province Villa Sri Lanka",
+    "Surf Stay Weligama",
+    "Paranakade Weligama Guest House",
   ],
   openGraph: {
-    title: "Saltroad Inn | Coastal Villa & Restaurant, Weligama",
+    title: "Saltroad Inn | Coastal Villa & Upstairs Dining, Weligama",
     description:
-      "Comfortable Family & Double Rooms with breakfast included and authentic upstairs restaurant in Weligama, Sri Lanka. Direct reservations: 076 740 6735.",
+      "Family & Double Rooms with kitchen, private bathroom, breakfast included & upstairs restaurant in Weligama, Southern Province. Direct booking: 076 740 6735.",
     type: "website",
     locale: "en_US",
   },
@@ -42,13 +48,19 @@ export default function RootLayout({
     "@type": "LodgingBusiness",
     name: "Saltroad Inn",
     description:
-      "Coastal Villa and Upstairs Restaurant in Weligama offering Family and Double Rooms with kitchen, private bathrooms, and breakfast included.",
+      "Coastal Villa and Upstairs Restaurant in Weligama, Southern Province, Sri Lanka offering Family and Double Rooms with kitchen, private bathrooms, and breakfast included.",
     telephone: "+94767406735",
     email: "saltroadinn128@gmail.com",
+    priceRange: "LKR 18,000 - LKR 25,000",
+    sameAs: [
+      "https://www.facebook.com/share/1KAiqE6VY7/",
+      "https://www.instagram.com/saltroadinn?dmpr=MWRlcmV1d29rZDNqcQ==",
+    ],
     address: {
       "@type": "PostalAddress",
       streetAddress: "159, New Galle Road, Paranakade",
       addressLocality: "Weligama",
+      addressRegion: "Southern Province",
       postalCode: "81700",
       addressCountry: "LK",
     },

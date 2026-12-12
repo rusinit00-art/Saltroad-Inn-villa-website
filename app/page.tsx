@@ -25,7 +25,6 @@ import {
   MessageCircle,
   ExternalLink,
   Trees,
-  Sparkles,
   Camera,
 } from "lucide-react";
 
@@ -341,8 +340,8 @@ export default function SaltroadInnPage() {
           <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-10 mb-10">
             <div className="max-w-2xl">
               <div className="inline-flex items-center gap-2 bg-amber-400/15 border border-amber-300/30 text-amber-200 px-3.5 py-1.5 rounded-full text-xs font-medium mb-6">
-                <Sparkles className="w-3.5 h-3.5" />
-                Weligama, Southern Coast • Sri Lanka
+                
+                Weligama, Southern Province • Sri Lanka
               </div>
               <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-5">
                 Welcome to Saltroad Inn — Coastal Stay &amp; Upstairs Dining
