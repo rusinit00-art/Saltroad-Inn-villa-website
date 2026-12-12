@@ -14,7 +14,7 @@ const playfair = Playfair_Display({
 
 export const metadata: Metadata = {
   title: "Saltroad Inn Weligama | Coastal Villa, Rooms & Upstairs Restaurant",
-  verification:{google:"TXBzHyqBRq3sV6BfFsneXOrKUeLQPI-MvpgGM8AMYCM"},
+  verification: { google: "T-XBzHyqBRq3sV6BfFsneXOrKUeLQPlMvpgGM8AMYCM" },
   description:
     "Stay at Saltroad Inn, 159 New Galle Road, Paranakade, Weligama, Southern Province, Sri Lanka. Family Room & Deluxe Double Rooms with kitchen, private bathroom, breakfast included & upstairs dining. Hotline / WhatsApp: 076 740 6735.",
   keywords: [
